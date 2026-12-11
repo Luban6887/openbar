@@ -1,0 +1,14 @@
+{
+  "task": "Example session work",
+  "percent": 42,
+  "state": "running",
+  "detail": "Example only — copy to status_<session-id>.json to try manually",
+  "steps": [
+    {"label": "Step 1", "status": "done"},
+    {"label": "Step 2", "status": "current"},
+    {"label": "Step 3", "status": "pending"}
+  ],
+  "elapsed_sec": 120,
+  "eta_sec": 180,
+  "updated_at": "just now"
+}

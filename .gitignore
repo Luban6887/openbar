@@ -1,0 +1,20 @@
+# Runtime session status (per-session files are local only)
+status_*.json
+status.json
+openbar_config.json
+status_demo.json
+
+# Local notes and patches
+memory_*.md
+patch_*.py
+
+# Screenshots and caches (docs/screenshots/ is tracked on purpose)
+/screenshot.png
+/shot_*.png
+/zoom_widget.png
+__pycache__/
+*.pyc
+
+# Environment and logs
+.env
+*.log
