@@ -33,6 +33,14 @@ if _wsrc.exists():
     (DEST_DIR / "widget").mkdir(parents=True, exist_ok=True)
     shutil.copyfile(_wsrc, DEST_DIR / "widget" / "openbar.py")
     print(f"copied widget/openbar.py -> {DEST_DIR / 'widget' / 'openbar.py'}")
+
+# Also install the openbar skill when running from a repo clone.
+_skills_src = Path(__file__).resolve().parent / "skills" / "openbar" / "SKILL.md"
+if _skills_src.exists():
+    _skill_dest = HOME / ".config" / "opencode" / "skills" / "openbar" / "SKILL.md"
+    _skill_dest.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(_skills_src, _skill_dest)
+    print(f"copied skill -> {_skill_dest}")
 if DEST_FILE.exists():
     DEST_FILE.unlink()
     print(f"removed legacy single-file plugin {DEST_FILE}")
